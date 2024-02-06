@@ -53,4 +53,11 @@ Solution:
 `<OrderItemShipGroupAssoc orderId="HWMDEMO1003" orderItemSeqId="001" quantity="2.000000" shipGroupSeqId="001"/> `
 
 `<OrderItemShipGroupAssoc orderId="HWMDEMO1003" orderItemSeqId="002" quantity="2.000000" shipGroupSeqId="001"/>  `
+
+`<Shipment destinationContactMechId="CONTACT_MECH_001" partyIdTo="PARTY_001" primaryOrderId="HWMDEMO1003" primaryShipGroupSeqId="001" shipmentId="HwmDemo1000" shipmentTypeId="OUTGOING_SHIPMENT" statusId="SHIPMENT_SHIPPED"/> `
+
+`<OrderShipment orderId="HWMDEMO1003" orderItemSeqId="001" quantity="2.000000" shipGroupSeqId="001" shipmentId="HwmDemo1000" shipmentItemSeqId="001"/>`
+
+`<OrderShipment orderId="HWMDEMO1003" orderItemSeqId="002" quantity="2.000000" shipGroupSeqId="001" shipmentId="HwmDemo1000" shipmentItemSeqId="002"/>`
+
 `</entity-engine-xml>`
