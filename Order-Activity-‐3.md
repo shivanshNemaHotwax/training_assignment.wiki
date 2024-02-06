@@ -47,5 +47,10 @@ unitPrice="300.000"/>
 <OrderItemShipGroupAssoc orderId="HWMDEMO1002" orderItemSeqId="001" quantity="2.000000" shipGroupSeqId="001"/> 
 
 <OrderItemShipGroupAssoc orderId="HWMDEMO1002" orderItemSeqId="002" quantity="2.000000" shipGroupSeqId="001"/>  
+<PaymentMethod partyId="PARTY_001" paymentMethodId="CASH_001" paymentMethodTypeId="CASH"/> 
+
+<OrderPaymentPreference createdByUserLogin="shivansh@21" orderId="HWMDEMO1002" orderPaymentPreferenceId="OPP_02" paymentMethodId="CASH_001" paymentMethodTypeId="CASH" />
+
+
 </entity-engine-xml>
 ```
