@@ -59,6 +59,9 @@ unitPrice="300.000"/>
 <OrderShipment orderId="HWMDEMO1003" orderItemSeqId="001" quantity="2.000000" shipGroupSeqId="001" shipmentId="HwmDemo1000" shipmentItemSeqId="001"/>
 
 <OrderShipment orderId="HWMDEMO1003" orderItemSeqId="002" quantity="2.000000" shipGroupSeqId="001" shipmentId="HwmDemo1000" shipmentItemSeqId="002"/>
+<CreditCard cardType="AMEX" expireDate="02/2100" firstNameOnCard="Mark" lastNameOnCard="Tailor" paymentMethodId="CREDIT_001"/>
+
+<OrderPaymentPreference createdByUserLogin="shivansh@21" orderId="HWMDEMO1003" orderPaymentPreferenceId="OPP_03" paymentMethodId="CREDIT_001" paymentMethodTypeId="CREDIT_CARD" statusId="PAYMENT_AUTHORIZED"/>
 
 </entity-engine-xml>
 
