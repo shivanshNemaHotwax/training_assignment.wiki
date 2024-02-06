@@ -83,4 +83,11 @@ Solution:
 `<OrderItemShipGroupAssoc orderId="HWMDEMO1000" orderItemSeqId="001" quantity="2.000000" shipGroupSeqId="001"/> `
 
 `<OrderItemShipGroupAssoc orderId="HWMDEMO1000" orderItemSeqId="002" quantity="2.000000" shipGroupSeqId="001"/> `
+
+`<PaymentMethod partyId="PARTY_001" paymentMethodId="CREDIT_001" paymentMethodTypeId="CREDIT_CARD"/> `
+
+`<CreditCard cardNumber="4111111111111111" cardType="CCT_VISA" expireDate="02/2100" firstNameOnCard="Mark" lastNameOnCard="Tailor" paymentMethodId="CREDIT_001"/>`
+
+`<OrderPaymentPreference createdByUserLogin="shivansh@21" orderId="HWMDEMO1000" orderPaymentPreferenceId="OPP_001" paymentMethodId="CREDIT_001" paymentMethodTypeId="CREDIT_CARD" statusId="PAYMENT_AUTHORIZED"/>`
+
 `</entity-engine-xml>`
