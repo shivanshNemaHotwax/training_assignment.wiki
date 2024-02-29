@@ -63,7 +63,7 @@ unitPrice="300.000"/>
 
 <CreditCard cardType="AMEX" expireDate="02/2100" firstNameOnCard="Mark" lastNameOnCard="Tailor" paymentMethodId="CREDIT_001"/>
 
-<OrderPaymentPreference orderId="HWMDEMO1003" orderPaymentPreferenceId="OPP_03" paymentMethodId="CREDIT_001" paymentMethodTypeId="CREDIT_CARD" statusId="PAYMENT_COMPLETED"/>
+<OrderPaymentPreference orderId="HWMDEMO1003" orderPaymentPreferenceId="OPP_03" paymentMethodId="CREDIT_001" paymentMethodTypeId="CREDIT_CARD" statusId="PAYMENT_SETTLED"/>
 
 </entity-engine-xml>
 
