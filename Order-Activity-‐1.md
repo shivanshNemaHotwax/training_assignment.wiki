@@ -25,7 +25,8 @@ Phone: 877.736.4080
 
 Solution:
 
-`<entity-engine-xml> 
+```xml
+<entity-engine-xml> 
 <Party partyId = "PARTY_001" partyTypeId = "PERSON"/>
 
 <Person partyId ="PARTY_001" firstName="Mark" lastName ="Tailor" />
@@ -82,4 +83,4 @@ Solution:
 
 <OrderPaymentPreference orderId="HWMDEMO1000" orderPaymentPreferenceId="OPP_001" paymentMethodId="CREDIT_001" paymentMethodTypeId="CREDIT_CARD" statusId="PAYMENT_AUTHORIZED"/>
 
-</entity-engine-xml>`
+</entity-engine-xml>```
