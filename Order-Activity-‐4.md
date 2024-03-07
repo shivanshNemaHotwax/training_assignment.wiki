@@ -55,15 +55,19 @@ unitPrice="300.000"/>
 
 <OrderItemShipGroupAssoc orderId="HWMDEMO1003" orderItemSeqId="002" quantity="1" shipGroupSeqId="001"/>  
 
+<CreditCard cardType="AMEX" expireDate="02/2100" firstNameOnCard="Mark" lastNameOnCard="Tailor" paymentMethodId="CREDIT_001"/>
+
+<OrderPaymentPreference orderId="HWMDEMO1003" orderPaymentPreferenceId="OPP_03" paymentMethodId="CREDIT_001" paymentMethodTypeId="CREDIT_CARD" statusId="PAYMENT_SETTLED"/>
+
 <Shipment destinationContactMechId="CONTACT_MECH_001" partyIdTo="PARTY_001" primaryOrderId="HWMDEMO1003" primaryShipGroupSeqId="001" shipmentId="HwmDemo1000" shipmentTypeId="OUTGOING_SHIPMENT" statusId="SHIPMENT_SHIPPED"/> 
 
 <OrderShipment orderId="HWMDEMO1003" orderItemSeqId="001" quantity="1" shipGroupSeqId="001" shipmentId="HwmDemo1000" shipmentItemSeqId="001"/>
 
 <OrderShipment orderId="HWMDEMO1003" orderItemSeqId="002" quantity="1" shipGroupSeqId="001" shipmentId="HwmDemo1000" shipmentItemSeqId="002"/>
 
-<CreditCard cardType="AMEX" expireDate="02/2100" firstNameOnCard="Mark" lastNameOnCard="Tailor" paymentMethodId="CREDIT_001"/>
+<ShipmentItem shipmentId="HwmDemo1000" shipmentItemSeqId="001" productId="FORKLIFT_BATTERY" quantity=”1”/>
 
-<OrderPaymentPreference orderId="HWMDEMO1003" orderPaymentPreferenceId="OPP_03" paymentMethodId="CREDIT_001" paymentMethodTypeId="CREDIT_CARD" statusId="PAYMENT_SETTLED"/>
+<ShipmentItem shipmentId="HwmDemo1000" shipmentItemSeqId="002" productId="GZ-2644"  quantity=”1”/>
 
 </entity-engine-xml>
 
