@@ -50,7 +50,7 @@ unitPrice="300.000"/>
 
 <PaymentMethod partyId="PARTY_001" paymentMethodId="CASH_001" paymentMethodTypeId="CASH"/> 
 
-<OrderPaymentPreference orderId="HWMDEMO1002" orderPaymentPreferenceId="OPP_02" paymentMethodId="CASH_001" paymentMethodTypeId="CASH" />
+<OrderPaymentPreference orderId="HWMDEMO1002" orderPaymentPreferenceId="OPP_02" paymentMethodId="CASH_001" paymentMethodTypeId="CASH" statusId="PAYMENT_CANCELLED"/>
 
 
 </entity-engine-xml>
